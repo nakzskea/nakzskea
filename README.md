@@ -73,6 +73,20 @@ Website built for an illustrator (my girlfriend 🤓), with a FALC portfolio, il
 </tr>
 
 <tr>
+<td width="35%"><img src="./hissatsudle.png" width="100%" alt="HissatsuDle"/></td>
+<td>
+
+**[HissatsuDle](https://github.com/nakzskea/hissatsudle)** — *Personal project* — [(link)](https://hissatsudle.fr)
+
+Daily guessing game about Inazuma Eleven's special moves. 879 techniques compiled from the official zukan and community wikis, five game modes including a 3×3 grid puzzle, available in French, English and Japanese, installable as a mobile app.
+
+`Next.js` `TypeScript` `React` `Python` `Vercel`
+
+</td>
+</tr>
+
+
+<tr>
 <td width="35%"><img src="./metro-idf-biv.png" width="100%" alt="metro-idf-biv"/></td>
 <td>
 
